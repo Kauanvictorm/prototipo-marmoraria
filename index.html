@@ -1,0 +1,601 @@
+<!doctype html>
+<html lang="pt-BR" data-theme="light">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f8f7f4">
+    <meta name="description" content="Pedra Nobre: projetos em pedras naturais e superfícies sob medida, do desenho à instalação.">
+    <title>Marmoraria Pedra Nobre | Precisão em cada detalhe</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <script>
+        try {
+            const savedTheme = localStorage.getItem('pedra-nobre-theme');
+            const systemTheme = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+            document.documentElement.dataset.theme = savedTheme || systemTheme;
+        } catch {
+            document.documentElement.dataset.theme = 'light';
+        }
+    </script>
+    <script src="js/main.js" defer></script>
+</head>
+
+<body id="topo">
+    <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+
+    <header class="site-header">
+        <div class="container header__inner">
+            <a class="brand" href="#topo" aria-label="Marmoraria Pedra Nobre, início">
+                <span class="brand__mark" aria-hidden="true">PN</span>
+                <span class="brand__name">PEDRA <span>NOBRE</span></span>
+            </a>
+
+            <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav"
+                aria-label="Abrir menu">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M4 7h16M4 12h16M4 17h16" />
+                </svg>
+            </button>
+
+            <nav class="primary-nav" id="primary-nav" aria-label="Navegação principal">
+                <a href="#topo">Início</a>
+                <a href="#catalogo">Catálogo</a>
+                <a href="#projetos">Projetos</a>
+                <a href="#diferenciais">Diferenciais</a>
+                <a href="#sobre">Sobre</a>
+                <a href="#depoimentos">Depoimentos</a>
+                <a href="#faq">FAQ</a>
+            </nav>
+
+            <div class="header__actions">
+                <button class="theme-toggle" type="button" aria-label="Ativar tema escuro" aria-pressed="false">
+                    <svg class="theme-toggle__sun" viewBox="0 0 24 24" aria-hidden="true">
+                        <circle cx="12" cy="12" r="4" />
+                        <path
+                            d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42" />
+                    </svg>
+                    <span class="theme-toggle__label">Tema escuro</span>
+                </button>
+                <a class="button button--small button--outline header__quote" href="#orcamento">Solicitar orçamento</a>
+            </div>
+        </div>
+    </header>
+
+    <main id="conteudo">
+        <section class="hero section" aria-labelledby="hero-title">
+            <!-- Foto Pexels. Substitua por assets/img/cozinha-alto-padrao.jpg quando disponível. -->
+            <img class="hero__background" src="https://images.pexels.com/photos/20348120/pexels-photo-20348120.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=2000" alt="Cozinha sofisticada com bancada de mármore, metais dourados e vegetação" width="2000" height="1333" fetchpriority="high">
+            <div class="container hero__grid">
+                <div class="hero__content">
+                    <p class="eyebrow"><span class="eyebrow__rule" aria-hidden="true"></span> Pedras naturais e superfícies sob medida</p>
+                    <h1 id="hero-title">Mármore, granito e superfícies sob medida para o seu projeto</h1>
+                    <p class="hero__lead">Medimos no local, planejamos cada corte e acompanhamos a instalação para que a pedra se ajuste ao seu espaço com precisão.</p>
+                    <div class="hero__actions">
+                        <a class="button button--primary" href="#orcamento">Solicitar orçamento</a>
+                        <a class="button button--hero-secondary" href="#catalogo">Ver catálogo</a>
+                    </div>
+                </div>
+            </div>
+            <a class="hero__scroll" href="#catalogo" aria-label="Rolar para o catálogo"><span
+                    aria-hidden="true"></span></a>
+        </section>
+
+        <section class="section materials" id="catalogo" aria-labelledby="materials-title">
+            <div class="container">
+                <div class="section-heading section-heading--split">
+                    <div>
+                        <p class="eyebrow"><span class="eyebrow__rule" aria-hidden="true"></span> Matéria & acabamento
+                        </p>
+                        <h2 id="materials-title">Escolha por onde<br><em>começa o projeto.</em></h2>
+                    </div>
+                    <p class="section-heading__aside">Cada chapa tem um desenho próprio. As fotos são referências
+                        visuais; confirme material, tonalidade e disponibilidade com uma amostra real.</p>
+                </div>
+
+                <div class="filter-bar" role="group" aria-label="Filtrar pedras por categoria">
+                    <button class="filter-button is-active" type="button" data-filter="todos" aria-pressed="true">Todos
+                        <span>08</span></button>
+                    <button class="filter-button" type="button" data-filter="marmores"
+                        aria-pressed="false">Mármores</button>
+                    <button class="filter-button" type="button" data-filter="granitos"
+                        aria-pressed="false">Granitos</button>
+                    <button class="filter-button" type="button" data-filter="quartzitos"
+                        aria-pressed="false">Quartzitos</button>
+                    <button class="filter-button" type="button" data-filter="industrializados"
+                        aria-pressed="false">Industrializados</button>
+                </div>
+                <p class="visually-hidden" data-filter-status aria-live="polite"></p>
+
+                <div class="materials-grid" data-materials-grid>
+                    <article class="material-card" data-category="marmores">
+                        <button class="material-card__image" type="button" data-lightbox data-title="Branco Paraná"
+                            data-description="Mármore claro com veios suaves. Exemplo de aplicação: bancadas e lavabos.">
+                            <!-- Foto gratuita do Pexels. Depois, use assets/img/branco-parana.jpg no src. -->
+                            <img src="https://api.aecweb.com.br/cls/anuncios/pes_117517/marmore-branco-parana-gran.webp" alt="Detalhe de superfície de mármore claro com veios naturais" width="720" height="840" loading="lazy" decoding="async">
+                            <span class="image-zoom" aria-hidden="true">Ampliar <span>↗</span></span>
+                        </button>
+                        <div class="material-card__info">
+                            <div>
+                                <p class="eyebrow">Mármore</p>
+                                <h3>Branco Paraná</h3>
+                            </div>
+                            <p class="material-card__use">Lavabos · bancadas</p>
+                        </div>
+                    </article>
+                    <article class="material-card" data-category="marmores">
+                        <button class="material-card__image" type="button" data-lightbox data-title="Travertino Romano"
+                            data-description="Pedra de tonalidade quente e desenho orgânico. Exemplo de aplicação: paredes e lavabos.">
+                            <!-- Foto gratuita do Pexels. Depois, use assets/img/travertino-romano.jpg no src. -->
+                            <img src="https://images.tcdn.com.br/img/img_prod/1048279/peitoril_marmore_travertino_romano_100x15x2_cm_743_1_c5fae1f784749d71f38bd2358e34e5d5.jpg" alt="Superfície de pedra em tons naturais quentes" width="720" height="840" loading="lazy" decoding="async">
+                            <span class="image-zoom" aria-hidden="true">Ampliar <span>↗</span></span>
+                        </button>
+                        <div class="material-card__info">
+                            <div>
+                                <p class="eyebrow">Mármore</p>
+                                <h3>Travertino Romano</h3>
+                            </div>
+                            <p class="material-card__use">Paredes · lavabos</p>
+                        </div>
+                    </article>
+                    <article class="material-card" data-category="granitos">
+                        <button class="material-card__image" type="button" data-lightbox data-title="Preto São Gabriel"
+                            data-description="Granito escuro de aparência uniforme. Exemplo de aplicação: cozinhas e espaços gourmet.">
+                            <!-- Foto gratuita do Pexels. Depois, use assets/img/preto-sao-gabriel.jpg no src. -->
+                            <img src="https://images.tcdn.com.br/img/img_prod/1048279/180_peitoril_granito_preto_sao_gabriel_100x15x2_cm_733_1_7aca782250e89016c1f526e27933d5ff.jpg" alt="Detalhe de granito escuro com granulação mineral" width="720" height="840" loading="lazy" decoding="async">
+                            <span class="image-zoom" aria-hidden="true">Ampliar <span>↗</span></span>
+                        </button>
+                        <div class="material-card__info">
+                            <div>
+                                <p class="eyebrow">Granito</p>
+                                <h3>Preto São Gabriel</h3>
+                            </div>
+                            <p class="material-card__use">Cozinhas · gourmet</p>
+                        </div>
+                    </article>
+                    <article class="material-card" data-category="granitos">
+                        <button class="material-card__image" type="button" data-lightbox data-title="Branco Itaúnas"
+                            data-description="Granito claro com granulação delicada. Exemplo de aplicação: bancadas e áreas gourmet.">
+                            <!-- Foto gratuita do Pexels. Depois, use assets/img/branco-itaunas.jpg no src. -->
+                            <img src="https://www.turimmarmores.com.br/wp-content/uploads/2023/10/GRANITO-BRANCO-ITAUNAS.png" alt="Detalhe de pedra clara com textura granulada" width="720" height="840" loading="lazy" decoding="async">
+                            <span class="image-zoom" aria-hidden="true">Ampliar <span>↗</span></span>
+                        </button>
+                        <div class="material-card__info">
+                            <div>
+                                <p class="eyebrow">Granito</p>
+                                <h3>Branco Itaúnas</h3>
+                            </div>
+                            <p class="material-card__use">Bancadas · gourmet</p>
+                        </div>
+                    </article>
+                    <article class="material-card" data-category="quartzitos">
+                        <button class="material-card__image" type="button" data-lightbox data-title="Taj Mahal"
+                            data-description="Quartzito de fundo claro e veios delicados. Exemplo de aplicação: ilhas e bancadas.">
+                            <!-- Foto gratuita do Pexels. Depois, use assets/img/quartzito-taj-mahal.jpg no src. -->
+                            <img src="https://www.pedralusa.com.br/wp-content/uploads/2026/02/perlasantana.jpg" alt="Pedra natural em tons areia com desenho geológico" width="720" height="840" loading="lazy" decoding="async">
+                            <span class="image-zoom" aria-hidden="true">Ampliar <span>↗</span></span>
+                        </button>
+                        <div class="material-card__info">
+                            <div>
+                                <p class="eyebrow">Quartzito</p>
+                                <h3>Taj Mahal</h3>
+                            </div>
+                            <p class="material-card__use">Ilhas · bancadas</p>
+                        </div>
+                    </article>
+                    <article class="material-card" data-category="quartzitos">
+                        <button class="material-card__image" type="button" data-lightbox data-title="Perla Santana"
+                            data-description="Quartzito de veios naturais marcantes. Exemplo de aplicação: painéis e lavabos.">
+                            <!-- Foto gratuita do Pexels. Depois, use assets/img/perla-santana.jpg no src. -->
+                            <img src="https://marmorarialajedepedra.com.br/fotos/1/314/PERLA%20SANTANA.jpg" alt="Superfície clara de mármore com veios escuros" width="720" height="840" loading="lazy" decoding="async">
+                            <span class="image-zoom" aria-hidden="true">Ampliar <span>↗</span></span>
+                        </button>
+                        <div class="material-card__info">
+                            <div>
+                                <p class="eyebrow">Quartzito</p>
+                                <h3>Perla Santana</h3>
+                            </div>
+                            <p class="material-card__use">Painéis · lavabos</p>
+                        </div>
+                    </article>
+                    <article class="material-card" data-category="industrializados">
+                        <button class="material-card__image" type="button" data-lightbox data-title="Calacatta Gold"
+                            data-description="Superfície industrializada de aparência marmorizada. Confirme disponibilidade e especificações com a equipe.">
+                            <!-- Foto gratuita do Pexels. Depois, use assets/img/calacatta-gold.jpg no src. -->
+                            <img src="https://marmorarialajedepedra.com.br/fotos/1/314/CALACATTA%20GOLD.jpg" alt="Bancada de cozinha em mármore claro" width="720" height="840" loading="lazy" decoding="async">
+                            <span class="image-zoom" aria-hidden="true">Ampliar <span>↗</span></span>
+                        </button>
+                        <div class="material-card__info">
+                            <div>
+                                <p class="eyebrow">Industrializado</p>
+                                <h3>Calacatta Gold</h3>
+                            </div>
+                            <p class="material-card__use">Ilhas · bancadas</p>
+                        </div>
+                    </article>
+                    <article class="material-card" data-category="industrializados">
+                        <button class="material-card__image" type="button" data-lightbox data-title="Quartzo Cinza"
+                            data-description="Superfície industrializada em tom cinza. Confirme disponibilidade e especificações com a equipe.">
+                            <!-- Foto gratuita do Pexels. Depois, use assets/img/quartzo-cinza.jpg no src. -->
+                            <img src="https://images.tcdn.com.br/img/img_prod/1048279/balcao_quartzo_pure_grey_100x40x2_cm_571_1_8aeed0d79dbe04996c2e3c063fc96760.jpg" alt="Superfície cinza de textura uniforme" width="720" height="840" loading="lazy" decoding="async">
+                            <span class="image-zoom" aria-hidden="true">Ampliar <span>↗</span></span>
+                        </button>
+                        <div class="material-card__info">
+                            <div>
+                                <p class="eyebrow">Industrializado</p>
+                                <h3>Quartzo Cinza</h3>
+                            </div>
+                            <p class="material-card__use">Bancadas · lavabos</p>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="section projects" id="projetos" aria-labelledby="projects-title">
+            <div class="container">
+                <div class="section-heading section-heading--split">
+                    <div>
+                        <p class="eyebrow"><span class="eyebrow__rule" aria-hidden="true"></span> Feito para cada espaço
+                        </p>
+                        <h2 id="projects-title">Pedra que encontra<br><em>o lugar certo.</em></h2>
+                    </div>
+                    <p class="section-heading__aside">Uma seleção demonstrativa de aplicações. Cada peça é desenhada a
+                        partir das medidas e necessidades do projeto.</p>
+                </div>
+                <div class="projects-grid">
+                    <figure class="project-card project-card--wide">
+                        <button class="project-card__image" type="button" data-lightbox data-title="Ilha gourmet"
+                            data-description="Projeto demonstrativo · quartzito claro">
+                            <!-- Foto gratuita do Pexels. Depois, use assets/img/ilha-gourmet.jpg no src. -->
+                            <img src="https://images.pexels.com/photos/8142046/pexels-photo-8142046.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1400" alt="Cozinha contemporânea com ilha e bancada escura" width="1200" height="760" loading="lazy" decoding="async">
+                            <span class="project-card__open" aria-hidden="true">↗</span>
+                        </button>
+                        <figcaption><span>01 / 06</span><strong>Ilha gourmet</strong><span>Quartzito claro</span>
+                        </figcaption>
+                    </figure>
+                    <figure class="project-card">
+                        <button class="project-card__image" type="button" data-lightbox data-title="Lavabo esculpido"
+                            data-description="Projeto demonstrativo · mármore claro">
+                            <!-- Foto gratuita do Pexels. Depois, use assets/img/lavabo-esculpido.jpg no src. -->
+                            <img src="https://images.pexels.com/photos/6920613/pexels-photo-6920613.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=900" alt="Lavabo contemporâneo com bancada e cuba de linhas simples" width="800" height="900" loading="lazy" decoding="async">
+                            <span class="project-card__open" aria-hidden="true">↗</span>
+                        </button>
+                        <figcaption><span>02 / 06</span><strong>Lavabo esculpido</strong><span>Mármore claro</span>
+                        </figcaption>
+                    </figure>
+                    <figure class="project-card">
+                        <button class="project-card__image" type="button" data-lightbox data-title="Painel de TV em mármore"
+                            data-description="Projeto demonstrativo · painel de TV revestido em mármore">
+                            <!-- Foto gratuita do Pexels. Depois, use assets/img/painel-tv-marmore.jpg no src. -->
+                            <img src="https://images.pexels.com/photos/6920454/pexels-photo-6920454.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=900" alt="Sala contemporânea com painel de TV integrado a uma parede de mármore" width="800" height="900" loading="lazy" decoding="async">
+                            <span class="project-card__open" aria-hidden="true">↗</span>
+                        </button>
+                        <figcaption><span>03 / 06</span><strong>Painel de TV</strong><span>Mármore claro</span>
+                        </figcaption>
+                    </figure>
+                    <figure class="project-card project-card--wide">
+                        <button class="project-card__image" type="button" data-lightbox data-title="Bancada de banheiro"
+                            data-description="Projeto demonstrativo · superfície clara">
+                            <!-- Foto gratuita do Pexels. Depois, use assets/img/bancada-banheiro.jpg no src. -->
+                            <img src="https://images.pexels.com/photos/8146152/pexels-photo-8146152.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1400" alt="Banheiro com paredes em mármore e bancada integrada" width="1200" height="760" loading="lazy" decoding="async">
+                            <span class="project-card__open" aria-hidden="true">↗</span>
+                        </button>
+                        <figcaption><span>04 / 06</span><strong>Bancada de banheiro</strong><span>Superfície
+                                clara</span></figcaption>
+                    </figure>
+                    <figure class="project-card">
+                        <button class="project-card__image" type="button" data-lightbox data-title="Espaço gourmet"
+                            data-description="Projeto demonstrativo · granito escuro">
+                            <!-- Foto gratuita do Pexels. Depois, use assets/img/churrasqueira.jpg no src. -->
+                            <img src="https://images.pexels.com/photos/9203767/pexels-photo-9203767.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=900" alt="Churrasqueira a gás em aço para área gourmet" width="800" height="900" loading="lazy" decoding="async">
+                            <span class="project-card__open" aria-hidden="true">↗</span>
+                        </button>
+                        <figcaption><span>05 / 06</span><strong>Espaço gourmet</strong><span>Granito escuro</span>
+                        </figcaption>
+                    </figure>
+                    <figure class="project-card project-card--wide">
+                        <button class="project-card__image" type="button" data-lightbox data-title="Mesa sob medida"
+                            data-description="Projeto demonstrativo · mármore com veios">
+                            <!-- Foto gratuita do Pexels. Depois, use assets/img/mesa-marmore.jpg no src. -->
+                            <img src="https://images.pexels.com/photos/6587894/pexels-photo-6587894.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=900" alt="Mesa de mármore em sala de jantar contemporânea" width="800" height="900" loading="lazy" decoding="async">
+                            <span class="project-card__open" aria-hidden="true">↗</span>
+                        </button>
+                        <figcaption><span>06 / 06</span><strong>Mesa sob medida</strong><span>Mármore com veios</span>
+                        </figcaption>
+                    </figure>
+                </div>
+            </div>
+        </section>
+
+        <section class="section process" id="diferenciais" aria-labelledby="process-title">
+            <div class="container process__layout">
+                <div class="section-heading process__intro">
+                    <p class="eyebrow"><span class="eyebrow__rule" aria-hidden="true"></span> Do primeiro traço à
+                        instalação</p>
+                    <h2 id="process-title">Precisão não é<br><em>um detalhe.</em></h2>
+                    <p>É o que conecta a escolha do material ao encaixe perfeito no ambiente.</p>
+                </div>
+                <ol class="process-list">
+                    <li><span class="process-list__number">01</span>
+                        <div>
+                            <h3>Medição técnica a laser</h3>
+                            <p>Levantamento preciso das dimensões e condições do local.</p>
+                        </div>
+                    </li>
+                    <li><span class="process-list__number">02</span>
+                        <div>
+                            <h3>Acabamento em meia-esquadria</h3>
+                            <p>Encontro de bordas a 45° para um acabamento contínuo e limpo.</p>
+                        </div>
+                    </li>
+                    <li><span class="process-list__number">03</span>
+                        <div>
+                            <h3>Equipe própria de instalação</h3>
+                            <p>Instalação conduzida pela equipe responsável pelo projeto.</p>
+                        </div>
+                    </li>
+                    <li><span class="process-list__number">04</span>
+                        <div>
+                            <h3>Prazo acompanhado de perto</h3>
+                            <p>Etapas alinhadas com você desde a aprovação do projeto.</p>
+                        </div>
+                    </li>
+                </ol>
+            </div>
+        </section>
+
+        <section class="section about" id="sobre" aria-labelledby="about-title">
+            <div class="container about__grid">
+                <div class="about__image">
+                    <!-- Foto gratuita do Pexels. Depois, use assets/img/oficina-pedra.jpg no src. -->
+                    <img src="https://images.pexels.com/photos/8031970/pexels-photo-8031970.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1200" alt="Ambiente de cozinha com bancada de pedra e marcenaria clara" width="1000" height="840" loading="lazy" decoding="async">
+                    <span class="about__image-label">Ofício, técnica e matéria</span>
+                </div>
+                <div class="about__content">
+                    <p class="eyebrow"><span class="eyebrow__rule" aria-hidden="true"></span> Sobre a Pedra Nobre</p>
+                    <h2 id="about-title">Cada projeto começa<br>por <em>escutar.</em></h2>
+                    <p>Somos uma marmoraria dedicada a transformar boas ideias em peças feitas para o espaço e para quem
+                        vive nele. Unimos conhecimento de materiais, fabricação cuidadosa e instalação sob medida.</p>
+                    <a class="text-link" href="#orcamento">Conte sobre seu projeto <span aria-hidden="true">↗</span></a>
+                    <div class="metrics" aria-label="Números demonstrativos da empresa">
+                        <div class="metric"><strong>5<span>+</span></strong><span>Anos de experiência</span></div>
+                        <div class="metric"><strong>50<span>+</span></strong><span>Projetos entregues</span></div>
+                        <div class="metric"><strong>100<span>%</span></strong><span>Sob medida</span></div>
+                    </div>
+                    <p class="demo-note">Métricas demonstrativas: confirme e substitua antes da publicação.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="section testimonials" id="depoimentos" aria-labelledby="testimonials-title">
+            <div class="container">
+                <div class="section-heading section-heading--split">
+                    <div>
+                        <p class="eyebrow"><span class="eyebrow__rule" aria-hidden="true"></span> Quem já projetou com a
+                            gente</p>
+                        <h2 id="testimonials-title">O resultado também<br><em>se sente.</em></h2>
+                    </div>
+                    <p class="section-heading__aside">Depoimentos de demonstração. Substitua por avaliações autorizadas
+                        de clientes antes de publicar.</p>
+                </div>
+                <div class="testimonial-grid">
+                    <figure class="testimonial">
+                        <span class="testimonial__quote" aria-hidden="true">“</span>
+                        <blockquote>“O cuidado com cada medida fez toda a diferença na nossa cozinha. O resultado ficou
+                            exatamente como imaginávamos.”</blockquote>
+                        <figcaption><strong>Marina e André</strong><span>Projeto residencial · exemplo</span>
+                        </figcaption>
+                    </figure>
+                    <figure class="testimonial">
+                        <span class="testimonial__quote" aria-hidden="true">“</span>
+                        <blockquote>“A escolha da pedra e o acabamento trouxeram unidade para o ambiente. Uma parceria
+                            muito atenta ao projeto.”</blockquote>
+                        <figcaption><strong>Camila R.</strong><span>Arquiteta parceira · exemplo</span></figcaption>
+                    </figure>
+                    <figure class="testimonial">
+                        <span class="testimonial__quote" aria-hidden="true">“</span>
+                        <blockquote>“Desde a medição até a instalação, fomos acompanhados em cada etapa. A bancada ficou
+                            impecável.”</blockquote>
+                        <figcaption><strong>Paulo e Renata</strong><span>Projeto residencial · exemplo</span>
+                        </figcaption>
+                    </figure>
+                </div>
+            </div>
+        </section>
+
+        <section class="section faq" id="faq" aria-labelledby="faq-title">
+            <div class="container faq__layout">
+                <div class="section-heading faq__intro">
+                    <p class="eyebrow"><span class="eyebrow__rule" aria-hidden="true"></span> Antes de começar</p>
+                    <h2 id="faq-title">Perguntas<br><em>frequentes.</em></h2>
+                    <p>Informações para dar o primeiro passo com mais clareza.</p>
+                </div>
+                <div class="faq-list">
+                    <details class="faq-item">
+                        <summary>A medição no local é gratuita?</summary>
+                        <div class="faq-item__answer">
+                            <p>A disponibilidade e as condições da visita técnica dependem da região e do projeto.
+                                Consulte a equipe ao solicitar seu orçamento.</p>
+                        </div>
+                    </details>
+                    <details class="faq-item">
+                        <summary>Quais regiões vocês atendem?</summary>
+                        <div class="faq-item__answer">
+                            <p>Informe sua cidade e bairro no formulário para confirmarmos a disponibilidade de
+                                atendimento.</p>
+                        </div>
+                    </details>
+                    <details class="faq-item">
+                        <summary>Como solicito um orçamento?</summary>
+                        <div class="faq-item__answer">
+                            <p>Preencha o formulário com o tipo de projeto, material de interesse e uma breve descrição.
+                                A mensagem será preparada para você enviar pelo WhatsApp.</p>
+                        </div>
+                    </details>
+                    <details class="faq-item">
+                        <summary>Qual é o prazo de entrega?</summary>
+                        <div class="faq-item__answer">
+                            <p>O prazo é informado após a definição do material, das medidas e do escopo de instalação.
+                                Peça uma previsão ao enviar seu projeto.</p>
+                        </div>
+                    </details>
+                    <details class="faq-item">
+                        <summary>Os serviços têm garantia?</summary>
+                        <div class="faq-item__answer">
+                            <p>As condições de garantia devem ser confirmadas no orçamento, de acordo com o material e o
+                                serviço contratados.</p>
+                        </div>
+                    </details>
+                    <details class="faq-item">
+                        <summary>Quais materiais vocês trabalham?</summary>
+                        <div class="faq-item__answer">
+                            <p>O catálogo apresenta exemplos de mármores, granitos, quartzitos e superfícies
+                                industrializadas. A disponibilidade pode variar; consulte a equipe.</p>
+                        </div>
+                    </details>
+                    <details class="faq-item">
+                        <summary>Que tipos de peças vocês produzem?</summary>
+                        <div class="faq-item__answer">
+                            <p>Bancadas, ilhas, lavabos, escadas, mesas e peças para espaços gourmet são alguns exemplos
+                                de projetos sob medida.</p>
+                        </div>
+                    </details>
+                    <details class="faq-item">
+                        <summary>Vocês fazem a instalação?</summary>
+                        <div class="faq-item__answer">
+                            <p>Sim. A proposta da Pedra Nobre inclui instalação realizada pela equipe responsável pelo
+                                projeto. Confirme os detalhes no orçamento.</p>
+                        </div>
+                    </details>
+                    <details class="faq-item">
+                        <summary>Qual é o horário de atendimento?</summary>
+                        <div class="faq-item__answer">
+                            <p>Envie uma mensagem pelo WhatsApp para consultar os horários disponíveis. Os dados de
+                                atendimento desta página são demonstrativos.</p>
+                        </div>
+                    </details>
+                </div>
+            </div>
+        </section>
+
+        <section class="section quote" id="orcamento" aria-labelledby="quote-title">
+            <div class="container quote__grid">
+                <div class="quote__intro">
+                    <p class="eyebrow"><span class="eyebrow__rule" aria-hidden="true"></span> Seu projeto começa aqui
+                    </p>
+                    <h2 id="quote-title">Vamos dar forma<br><em>à sua ideia?</em></h2>
+                    <p>Conte um pouco sobre o espaço. A equipe retorna para entender os próximos passos.</p>
+                    <div class="quote__contact">
+                        <span class="quote__contact-label">WhatsApp demonstrativo</span>
+                        <a href="https://wa.me/5511999999999" data-whatsapp-link>+55 (11) 99999-9999 <span
+                                aria-hidden="true">↗</span></a>
+                        <small>Substituir pelo número comercial antes da publicação.</small>
+                    </div>
+                </div>
+                <!-- EDITE_AQUI: data-whatsapp alimenta o formulário e os links do WhatsApp. Use apenas DDI, DDD e número. -->
+                <form class="quote-form" data-quote-form data-whatsapp="5511999999999" novalidate>
+                    <div class="form-row">
+                        <div class="form-field">
+                            <label for="name">Seu nome <span aria-hidden="true">*</span></label>
+                            <input id="name" name="name" type="text" autocomplete="name" required aria-describedby="name-error">
+                            <small class="field-error" id="name-error"></small>
+                        </div>
+                        <div class="form-field">
+                            <label for="phone">WhatsApp <span aria-hidden="true">*</span></label>
+                            <input id="phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" required aria-describedby="phone-hint phone-error">
+                            <small class="field-hint" id="phone-hint">Com DDD, para contato sobre o projeto.</small>
+                            <small class="field-error" id="phone-error"></small>
+                        </div>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-field">
+                            <label for="project-type">Tipo de projeto <span aria-hidden="true">*</span></label>
+                            <select id="project-type" name="projectType" required aria-describedby="project-type-error">
+                                <option value="">Selecione</option>
+                                <option>Cozinha</option>
+                                <option>Banheiro ou lavabo</option>
+                                <option>Espaço gourmet</option>
+                                <option>Escada</option>
+                                <option>Mesa ou outro móvel</option>
+                                <option>Outro</option>
+                            </select>
+                            <small class="field-error" id="project-type-error"></small>
+                        </div>
+                        <div class="form-field">
+                            <label for="stone">Pedra de interesse</label>
+                            <select id="stone" name="stone">
+                                <option value="">Ainda não defini</option>
+                                <option>Mármore</option>
+                                <option>Granito</option>
+                                <option>Quartzito</option>
+                                <option>Superfície industrializada</option>
+                                <option>Quero orientação</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="form-field">
+                        <label for="message">Observações <span class="field-optional">Opcional</span></label>
+                        <textarea id="message" name="message" rows="3"
+                            placeholder="Conte um pouco sobre as medidas, o espaço ou sua ideia."></textarea>
+                    </div>
+                    <p class="form-error-summary" data-form-summary role="alert" tabindex="-1" hidden></p>
+                    <button class="button button--primary quote-form__submit" type="submit">Continuar pelo WhatsApp</button>
+                    <p class="quote-form__note">Ao continuar, seus dados serão incluídos na mensagem para a equipe. O
+                        envio acontece no WhatsApp.</p>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <!-- EDITE_AQUI: atualize endereço, cidade, horário, telefone e Instagram antes da publicação. -->
+        <div class="container footer__top">
+            <div class="footer__brand-block">
+                <a class="brand brand--footer" href="#topo" aria-label="Pedra Nobre, voltar ao início"><span
+                        class="brand__mark" aria-hidden="true">PN</span><span class="brand__name">PEDRA
+                        <span>NOBRE</span></span></a>
+                <p>Pedras e superfícies sob medida,<br>com precisão em cada detalhe.</p>
+            </div>
+            <div class="footer__column">
+                <h2>Explore</h2><a href="#catalogo">Catálogo</a><a href="#projetos">Projetos</a><a
+                    href="#diferenciais">Diferenciais</a>
+            </div>
+            <div class="footer__column">
+                <h2>Atendimento</h2><a href="#orcamento">Solicitar orçamento</a><a href="#faq">Perguntas
+                    frequentes</a><span>Endereço: editar rua e número</span><span>Cidade/UF: editar região</span>
+            </div>
+            <div class="footer__column">
+                <h2>Contato</h2><a href="https://wa.me/5511999999999" data-whatsapp-link>+55 (11) 99999-9999</a><a
+                    href="https://www.instagram.com/marmorariapedranobre/" target="_blank"
+                    rel="noopener noreferrer">Instagram: @marmorariapedranobre</a><span>Horários: confirmar com a
+                    equipe</span>
+            </div>
+        </div>
+        <div class="container footer__bottom"><span>© <span data-current-year>2026</span> Marmoraria Pedra
+                Nobre</span><span>Conteúdo e dados demonstrativos desenvolvido por Victor.</span><a href="#topo">Voltar ao
+                início ↑</a></div>
+    </footer>
+
+    <a class="whatsapp-float" href="https://wa.me/5511999999999" data-whatsapp-link
+        aria-label="Falar com a Marmoraria Pedra Nobre pelo WhatsApp">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path
+                d="M20.52 3.48A11.9 11.9 0 0 0 12.04 0C5.46 0 .11 5.35.11 11.93c0 2.1.55 4.15 1.6 5.96L0 24l6.27-1.64a11.9 11.9 0 0 0 5.77 1.47h.01c6.58 0 11.93-5.35 11.93-11.93 0-3.19-1.24-6.19-3.46-8.42ZM12.05 21.8h-.01a9.9 9.9 0 0 1-5.04-1.38l-.36-.21-3.72.98.99-3.63-.23-.37a9.9 9.9 0 0 1-1.52-5.26c0-5.47 4.45-9.92 9.93-9.92a9.86 9.86 0 0 1 7.02 2.91 9.86 9.86 0 0 1 2.9 7.02c0 5.48-4.45 9.93-9.96 9.93Zm5.45-7.43c-.3-.15-1.77-.87-2.04-.97-.28-.1-.48-.15-.68.15-.2.3-.78.97-.96 1.17-.18.2-.35.22-.65.07-.3-.15-1.27-.47-2.42-1.5-.9-.8-1.5-1.78-1.67-2.08-.18-.3-.02-.46.13-.61.13-.13.3-.35.45-.53.15-.18.2-.3.3-.5.1-.2.05-.38-.03-.53-.07-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51l-.58-.01c-.2 0-.53.07-.81.38-.28.3-1.06 1.03-1.06 2.5s1.09 2.9 1.24 3.1c.15.2 2.15 3.28 5.2 4.6.73.31 1.3.5 1.74.63.73.23 1.4.2 1.93.12.59-.09 1.77-.73 2.02-1.43.25-.7.25-1.3.18-1.43-.08-.13-.28-.2-.58-.35Z" />
+        </svg>
+    </a>
+
+    <dialog class="lightbox" data-lightbox-dialog aria-labelledby="lightbox-title">
+        <button class="lightbox__close" type="button" data-lightbox-close aria-label="Fechar imagem ampliada">×</button>
+        <div class="lightbox__media"><img data-lightbox-image src="" alt="" width="1200" height="900"></div>
+        <div class="lightbox__caption">
+            <h2 id="lightbox-title" data-lightbox-title></h2>
+            <p data-lightbox-description></p>
+        </div>
+    </dialog>
+</body>
+
+</html>
