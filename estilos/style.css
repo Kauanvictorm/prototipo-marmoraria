@@ -494,22 +494,24 @@ h2 em {
   padding-block: 24px 12px;
 }
 
-.hero .eyebrow {
-  color: #e3c184;
-}
-
 .hero h1 {
   max-width: 760px;
   margin-top: 22px;
   color: #ffffff;
   font-size: 72px;
-  line-height: 1.02;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  line-height: 1.2;
 }
 
-.hero h1 em {
-  color: #e3c184;
+.hero h1 span {
+  display: block;
+  margin-top: 4px;
+  color: var(--text-muted);
+  font-size: 0.72em;
+  font-weight: 500;
+  letter-spacing: 0.24em;
 }
-
 .hero__lead {
   max-width: 620px;
   margin-top: 22px;
@@ -672,6 +674,9 @@ h2 em {
 .image-zoom span {
   color: var(--accent);
 }
+.image-zoom span svg {
+  display: block;
+}
 
 .material-card__info {
   display: flex;
@@ -691,13 +696,6 @@ h2 em {
   line-height: 1.05;
 }
 
-.material-card__use {
-  max-width: 110px;
-  color: var(--text-muted);
-  font-size: 12px;
-  line-height: 1.5;
-  text-align: right;
-}
 
 .projects-grid {
   display: grid;

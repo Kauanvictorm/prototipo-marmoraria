@@ -217,6 +217,9 @@
     font-size: 46px;
     line-height: 1.05;
   }
+  .hero h1 span {
+    letter-spacing: 0.14em;
+  }
 
   .hero__lead {
     margin-top: 18px;
@@ -278,11 +281,6 @@
 
   .material-card h3 {
     font-size: 21px;
-  }
-
-  .material-card__use {
-    margin-top: 6px;
-    text-align: left;
   }
 
   .image-zoom {
