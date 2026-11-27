@@ -269,7 +269,7 @@ const reduceMotion = window.matchMedia(
   "(prefers-reduced-motion: reduce)",
 ).matches;
 const revealTargets = document.querySelectorAll(
-  ".hero__content, .hero__visual, .section-heading, .material-card, .project-card, .process-list li, .about__image, .metric, .testimonial, .faq-item, .quote__intro, .quote-form",
+  ".hero__content, .section-heading, .material-card, .project-card, .process-list li, .about__image, .metric, .testimonial, .faq-item, .quote__intro, .quote-form",
 );
 
 if (!reduceMotion && "IntersectionObserver" in window) {
